@@ -86,4 +86,3 @@
 
   </#if>
 </@layout.registrationLayout>
-
