@@ -222,18 +222,21 @@ input[type="email"]:focus {
    ========================================================= */
 
 #kc-page-title {
-  display: block !important;
+  width: 100% !important;
   margin: 0 !important;
   padding: 0 !important;
-  height: auto !important;
-  line-height: normal !important;
+  text-align: center !important;
+  display: flex !important;
+  justify-content: center !important;
 }
 
 .login-pf-header {
   display: flex !important;
   justify-content: center !important;
   align-items: center !important;
-  padding: 18px 0 14px 0 !important;
+  width: 100% !important;
+  padding: 24px 0 20px 0 !important;
+  text-align: center !important;
 }
 
 .empresa-logo {
@@ -241,14 +244,11 @@ input[type="email"]:focus {
   justify-content: center !important;
   align-items: center !important;
   width: 100% !important;
-  margin: 0 !important;
 }
 
 .empresa-logo img {
   display: block !important;
+  margin: 0 auto !important;
   max-width: 260px !important;
-  width: auto !important;
   height: auto !important;
-  opacity: 1 !important;
-  visibility: visible !important;
 }
