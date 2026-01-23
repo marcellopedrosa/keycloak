@@ -67,6 +67,8 @@ services:
     command: >
       start
     restart: unless-stopped
+    volumes:
+      - /srv/keycloak/themes:/opt/keycloak/themes:ro
     healthcheck:
       test: ["CMD", "bash", "-c", "curl -fsS http://localhost:8080/auth/ || exit 1"]
       interval: 10s
