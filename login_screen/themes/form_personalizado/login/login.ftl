@@ -1,26 +1,21 @@
 <#import "template.ftl" as layout>
 
-<@layout.registrationLayout displayMessage=true displayInfo=true; section>
+<@layout.registrationLayout displayMessage=false displayInfo=true; section>
   <#if section = "header">
     <#-- header vazio -->
   <#elseif section = "form">
 
     <div class="empresa-logo">
-      <img src="${url.resourcesPath}/img/logo-empresa.png" alt="empresa" />
+      <img src="${url.resourcesPath}/img/logo-fachesf.png" alt="empresa" />
     </div>
 
-    <#-- MENSAGEM GLOBAL (segura) -->
-    <#if message?has_content>
-      <div class="alert alert-error">
-        <span class="kc-feedback-text">${message.summary}</span>
-      </div>
-    </#if>
-
-    <form id="kc-form-login" onsubmit="login.disabled = true; return true;"
-          action="${url.loginAction}" method="post">
+    <form id="kc-form-login"
+          onsubmit="login.disabled = true; return true;"
+          action="${url.loginAction}"
+          method="post">
 
       <div class="form-group">
-        <label for="username"> ${msg("usernameOrEmail")} </label>
+        <label for="username">${msg("usernameOrEmail")}</label>
 
         <input
           tabindex="1"
@@ -41,7 +36,7 @@
       </div>
 
       <div class="form-group">
-        <label for="password"> ${msg("password")} </label>
+        <label for="password">${msg("password")}</label>
 
         <div class="password-wrap">
           <input
