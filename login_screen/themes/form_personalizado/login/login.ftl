@@ -6,7 +6,7 @@
   <#elseif section = "form">
 
     <div class="empresa-logo">
-      <img src="${url.resourcesPath}/img/logo-fachesf.png" alt="empresa" />
+      <img src="${url.resourcesPath}/img/logo-empresa.png" alt="empresa" />
     </div>
 
     <form id="kc-form-login"
@@ -86,3 +86,4 @@
 
   </#if>
 </@layout.registrationLayout>
+
