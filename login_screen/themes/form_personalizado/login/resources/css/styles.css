@@ -1,0 +1,254 @@
+/* =========================================================
+   RESET / FUNDO BRANCO TOTAL (PatternFly / Keycloak)
+   ========================================================= */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff !important;
+  background-image: none !important;
+  height: 100%;
+}
+
+body {
+  color: #1f2933;
+}
+
+/* Remove qualquer background/overlay do Keycloak */
+.login-pf,
+.login-pf body,
+.pf-c-background-image,
+.pf-c-background-image::before,
+.pf-c-background-image::after,
+#kc-content,
+#kc-content-wrapper,
+#kc-form,
+.card-pf {
+  background-color: #ffffff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove o header padrão do Keycloak */
+#kc-header,
+#kc-header-wrapper {
+  display: none !important;
+}
+
+/* =========================================================
+   CONTAINER PRINCIPAL
+   ========================================================= */
+
+#kc-content {
+  padding-top: 40px;
+}
+
+#kc-content-wrapper {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* =========================================================
+   LOGO empresa
+   ========================================================= */
+
+.empresa-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.empresa-logo img {
+  max-width: 260px;
+  height: auto;
+}
+
+/* =========================================================
+   FORMULÁRIO
+   ========================================================= */
+
+.kcFormGroupClass,
+.form-group {
+  margin-bottom: 18px;
+}
+
+/* Labels */
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #2f3b45;
+}
+
+/* =========================================================
+   INPUTS (Borda tracejada)
+   ========================================================= */
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  width: 100%;
+  height: 48px;
+  padding: 10px 12px;
+  font-size: 14px;
+
+  border: 2px dashed #9aa3ad;
+  border-radius: 10px;
+
+  background-color: #ffffff;
+  color: #1f2933;
+
+  box-shadow: none;
+}
+
+/* Focus */
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+  outline: none;
+  border-style: solid;
+  border-color: #2b78c5;
+}
+
+/* =========================================================
+   CAMPO SENHA COM ÍCONE
+   ========================================================= */
+
+.password-wrap {
+  position: relative;
+}
+
+.password-wrap input {
+  padding-right: 44px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.toggle-password svg {
+  width: 20px;
+  height: 20px;
+  stroke: #6b7280;
+}
+
+/* =========================================================
+   BOTÃO ENTRAR
+   ========================================================= */
+
+#kc-login {
+  width: 100%;
+  height: 48px;
+
+  background-color: #2b78c5;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+
+  cursor: pointer;
+}
+
+/* Hover */
+#kc-login:hover {
+  filter: brightness(0.95);
+}
+
+/* =========================================================
+   LINKS (RECUPERAR / ALTERAR SENHA)
+   ========================================================= */
+
+.empresa-links {
+  margin-top: 12px;
+  font-size: 13px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.empresa-links a {
+  color: #2b78c5;
+  text-decoration: none;
+}
+
+.empresa-links a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   ERROS / MENSAGENS
+   ========================================================= */
+
+.kc-feedback-text,
+.alert-error {
+  color: #c91919;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 480px) {
+  #kc-content {
+    padding-top: 24px;
+  }
+
+  .empresa-logo img {
+    max-width: 220px;
+  }
+}
+
+
+/* =========================================================
+   GARANTIR LOGO VISÍVEL NO HEADER DO CARD
+   (seu DOM mostrou que ela está dentro de #kc-page-title)
+   ========================================================= */
+
+#kc-page-title {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  height: auto !important;
+  line-height: normal !important;
+}
+
+.login-pf-header {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 18px 0 14px 0 !important;
+}
+
+.empresa-logo {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin: 0 !important;
+}
+
+.empresa-logo img {
+  display: block !important;
+  max-width: 260px !important;
+  width: auto !important;
+  height: auto !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
