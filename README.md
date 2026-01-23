@@ -1,10 +1,14 @@
 ## Configuração do Keycloak versão mais atual com form de login personalizado
 
-### Local do formulário personalizado
+### 1. Local do formulário personalizado
 
 - /srv/keycloak/themes
+  
+### 2. Exemplo do form com logo marca da empresa
 
-### docker-compose.yml
+- https://github.com/marcellopedrosa/keycloak/tree/main/login_screen/themes/form_personalizado/login
+
+### 3. docker-compose.yml
 
 ```
 version: '3.8'
